@@ -10,7 +10,7 @@ import scala.util.Properties
 object Versions {
   def scala3                  = "3.9.0"
   def scalaJsVersion          = "1.23.0"
-  def jsoniterVersion         = "2.43.0"
+  def jsoniterVersion         = "2.45.0"
   def scalaJsImportMapVersion = "0.2.0"
   // JDK version targeted by the published artifacts (-release / -java-output-version)
   def javaOutputVersion       = 17
