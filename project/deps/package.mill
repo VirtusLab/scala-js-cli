@@ -26,7 +26,7 @@ object Versions {
   }
   // svm 25.x is published as Java 21 bytecode, so compiling against it requires a JDK 21+
   def graalSvmVersion = "25.0.5.1"
-  def munitVersion    = "1.3.6"
+  def munitVersion    = "1.3.7"
   def osLibVersion    = "0.11.10"
   def pprintVersion   = "0.9.6"
   def coursierVersion = "2.1.27"
